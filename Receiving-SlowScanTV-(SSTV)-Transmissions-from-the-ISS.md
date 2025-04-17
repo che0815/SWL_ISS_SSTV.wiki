@@ -40,7 +40,7 @@ Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.v
 
 | Station | [www.w5sat.com](https://www.w5sat.com/#freq=145800000,mod=nfm,secondary_mod=sstv,sql=-150) |
 | ----------- | ----------- |
-| transmission |  wav-file            |
+| transmission |  [wav-file](https://github.com/che0815/SWL_ISS_SSTV/blob/ce5f396f883b96bbd925ffe863d581cbc0d00d32/REC-250416-132757-145801.wav)            |
 | SSTV-plugin on website | ![EX2 - via Browser](https://github.com/user-attachments/assets/ec893a0b-d457-499e-b2a1-bf47979ea4c0) |
 | QSSTV on Raspberry Pi  | ![EX2 - QSSTV](https://github.com/user-attachments/assets/75346c18-1800-489d-9df0-eeb5af95c285) |
 
@@ -50,6 +50,6 @@ Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.v
 | Station | QTH-locator | Station | 
 | ----------- | ----------- |----------- |
 | [slc2meters.sdrutah.org](http://slc2meters.sdrutah.org:8901) |  [DN40cq](https://www.levinecentral.com/ham/grid_square.php?&Grid=DN40cq&Zoom=10&sm=y)| M2 "Egg Beater" 2 meter antenna ("Space-to-Earth" receiver)
-
+| [www.w5sat.com/](https://www.w5sat.com/) |  [DN41ct](https://www.levinecentral.com/ham/grid_square.php?&Grid=DN41ct&Zoom=10&sm=y)|  - 
 
 
