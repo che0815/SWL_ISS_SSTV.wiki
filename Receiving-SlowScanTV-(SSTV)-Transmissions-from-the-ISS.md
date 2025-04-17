@@ -1,3 +1,5 @@
+# Introduction
+
 The following transmissions where recorded during the ARISS SSTV broadcast [HUMANS IN SPACE](https://amsat-uk.org/2025/04/10/iss-sstv-april-11-16-humans-in-space/).
 
 The ISS sent at 145.800 MHz FM (+/-3.5 kHz Doppler Shift)
@@ -13,4 +15,17 @@ Decoded images can be uploaded to [ARISS-usa.org/ARISS_SSTV/](https://ariss-usa.
 :-------------------------:|:-------------------------:
 ![SSTV-signal](https://github.com/user-attachments/assets/56997e5c-51d1-4901-863a-46d131a5a98f)  |  ![websdr_recording_2025-04-15T14_14_34Z_145800 3kHz](https://github.com/user-attachments/assets/d765ebd1-0b16-445d-b8b9-366bfe39a76c)
 
+# Locating the ISS
+It takes the station 92 minutes to make a complete circuit of Earth. Receiving the signals needs to be planed in advance.  
+[ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station) provides a nice visualisation featuring current position, past and future trajectory and an estimate of the horizon which makes it easier to judge which stations might be able to receive the signal.  
+Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.vierwandfrei.de) because it allows to plot the path for a given interval.
+
+| [ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station)                     |  [iss.vierwandfrei.de](https://iss.vierwandfrei.de)             |
+:-------------------------:|:-------------------------:
+<img width="269" alt="ISShorizon" src="https://github.com/user-attachments/assets/210dccc0-b1bc-4c0a-aa5d-e79b3ca37961" />  |  <img width="306" alt="ISSpaths" src="https://github.com/user-attachments/assets/d0dc669e-61e0-490b-b1d5-438383811222" />
+
+
+
+
+ 
 
