@@ -1,0 +1,13 @@
+The following transmissions where recorded during the ARISS SSTV broadcast [HUMANS IN SPACE](https://amsat-uk.org/2025/04/10/iss-sstv-april-11-16-humans-in-space/).
+
+The ISS sent at 145.800 MHz FM (+/-3.5 kHz Doppler Shift)
+SSTV Mode: PD120 (Transmission cycle 2 minutes on, 2 minutes off)
+
+All transmissions shown here were recorded using radios connected to the internet. These receivers can be found via [WebSDR.org](http://websdr.org) or [rx-tx.info](https://rx-tx.info/map-sdr-points?freq_of=145.8&freq_to=145.8&bands=All&country=All&title=&qth=&url=&type%5B1%5D=1&type%5B3%5D=3&type%5B2%5D=2#close).
+
+Some webSDRs allow to record the received signals to a .wav-file which allows to save the transmission and process it later. Some webSDRs allow to decode the image in the browser.
+
+Decoded images can be uploaded to [ARISS-usa.org/ARISS_SSTV/](https://ariss-usa.org/ARISS_SSTV/) to receive an ARISS SSTV Award.
+
+
+
