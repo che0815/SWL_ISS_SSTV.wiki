@@ -20,11 +20,20 @@ It takes the station 92 minutes to make a complete circuit of Earth. Receiving t
 [ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station) provides a nice visualisation featuring current position, past and future trajectory and an estimate of the horizon which makes it easier to judge which stations might be able to receive the signal.  
 Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.vierwandfrei.de) because it allows to plot the path for a given interval.
 
+
 | [ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station)                     |  [iss.vierwandfrei.de](https://iss.vierwandfrei.de)             |
 :-------------------------:|:-------------------------:
 <img width="269" alt="ISShorizon" src="https://github.com/user-attachments/assets/210dccc0-b1bc-4c0a-aa5d-e79b3ca37961" />  |  <img width="306" alt="ISSpaths" src="https://github.com/user-attachments/assets/d0dc669e-61e0-490b-b1d5-438383811222" />
 
+# Receiving and decoding the signals
 
+## Example 1
+
+| Station | [slc2meters.sdrutah.org](http://slc2meters.sdrutah.org:8901) |
+| ----------- | ----------- |
+| transmission |  [wav-file](https://github.com/che0815/SWL_ISS_SSTV/blob/e9f19c0f32fc88dcf46d2a2020e432d7e06161d4/websdr_recording_2025-04-14T19_58_10Z_145797.2kHz.wav)             |
+| QSSTV on Raspberry Pi | ![EX1-raspi - QSSTV](https://github.com/user-attachments/assets/a76bdbbe-b4f4-4f83-900f-b188c7b74030)  |
+| CQ SSTV on iOS | ![EX1-iOS - CQSSTV](https://github.com/user-attachments/assets/8178f938-4112-4784-8f24-4a49d6cebb48) |
 
 
  
