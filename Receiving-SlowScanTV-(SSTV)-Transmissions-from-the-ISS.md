@@ -9,5 +9,8 @@ Some webSDRs allow to record the received signals to a .wav-file which allows to
 
 Decoded images can be uploaded to [ARISS-usa.org/ARISS_SSTV/](https://ariss-usa.org/ARISS_SSTV/) to receive an ARISS SSTV Award.
 
+| Signal in Waterfall-Plot |  Decoded Image             |
+:-------------------------:|:-------------------------:
+![SSTV-signal](https://github.com/user-attachments/assets/56997e5c-51d1-4901-863a-46d131a5a98f)  |  ![websdr_recording_2025-04-15T14_14_34Z_145800 3kHz](https://github.com/user-attachments/assets/d765ebd1-0b16-445d-b8b9-366bfe39a76c)
 
 
