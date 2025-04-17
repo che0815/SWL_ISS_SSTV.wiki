@@ -38,7 +38,12 @@ Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.v
 
 ## Example 2
 
-comming soon....
+| Station | [www.w5sat.com](https://www.w5sat.com/#freq=145800000,mod=nfm,secondary_mod=sstv,sql=-150) |
+| ----------- | ----------- |
+| transmission |  wav-file            |
+| SSTV-plugin on website | ![EX2 - via Browser](https://github.com/user-attachments/assets/ec893a0b-d457-499e-b2a1-bf47979ea4c0) |
+| QSSTV on Raspberry Pi  | ![EX2 - QSSTV](https://github.com/user-attachments/assets/75346c18-1800-489d-9df0-eeb5af95c285) |
+
 
 # Stations
 
