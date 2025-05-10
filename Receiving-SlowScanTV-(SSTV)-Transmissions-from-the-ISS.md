@@ -55,5 +55,7 @@ Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.v
 
 # ToDo:
 - incorporate the info from this [post](https://www.reddit.com/r/SSTV/comments/j6p7ht/sstv_via_websdr/)
-- add the other links for position/transit calculatio
+- add the other links for position/transit calculation
+- add Dates and time
+- add specifics to the Pi setup
 
