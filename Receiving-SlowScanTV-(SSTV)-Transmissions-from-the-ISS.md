@@ -53,3 +53,7 @@ Another very helpful service is provided via [iss.vierwandfrei.de](https://iss.v
 | [www.w5sat.com/](https://www.w5sat.com/) |  [DN41ct](https://www.levinecentral.com/ham/grid_square.php?&Grid=DN41ct&Zoom=10&sm=y)|  - 
 
 
+# ToDo:
+- incorporate the info from this [post](https://www.reddit.com/r/SSTV/comments/j6p7ht/sstv_via_websdr/)
+- add the other links for position/transit calculatio
+
